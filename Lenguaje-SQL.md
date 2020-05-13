@@ -1,0 +1,4 @@
+- SQL como lenguaje de definición de datos
+- Estructura y restricciones: base de datos en SQL.
+- Instrucción INSERT.
+- Ejemplo.
