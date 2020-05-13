@@ -32,6 +32,7 @@ suelen representar elementos de la vida real tales como: personas, lugares, cosa
 Características únicas de las entidades que brindan una descripción de estas. A una ocurrencia 
 (o instancia) de un atributo en una relación o entidad se le conoce como *valor de atributo*.
 Existen dos tipos de atributos:
+
 **Identificador/llave**: detalla una característica única de una entidad. Pueden existir más de un
 identificador en una entidad.
 	
