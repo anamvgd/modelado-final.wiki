@@ -1,0 +1,5 @@
+- Elementos sintácticos de la notación de Chen.
+- Elementos sintácticos de la notación pata de Gallina.
+- Estándares de nombrado: Chen.
+- Estándares de nombrado: pata de Gallina.
+- Chen vs Pata de Gallina.
