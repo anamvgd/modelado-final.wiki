@@ -1,3 +1,27 @@
-- Diseño de una base de datos: requerimientos.
-- Elementos de un modelo conceptual: entidades, atributos, relaciones.
-- Explicar el proceso para hacer un modelo conceptual usando un ejemplo
+# Diseño de una base de datos: requerimientos.
+## 1. Requerimientos
+Para satisfacer los requerimientos de información de una organización, es necesario previamente
+haber entrevistado a los usuarios finales del aplicativo, esto con la finalidad de tener un formato formal con la especificación de los requerimientos, los cuales pueden consistir en: datos a procesar
+relaciones naturales y el software en el que se desea implementar.
+## 2. Diseño lógico
+Es deseable que en este paso se muestren la totalidad de los datos y relaciones recolectadas en el paso
+anterior, esto se puede hacer mediante lenguajes tales como UML o ER.
+### 2.1 Modelo conceptual de los datos
+Una vez escogido el lenguaje en el cual se hizo un bosquejo de los requerimientos, se procede a analizar
+de manera exhaustiva los datos, para así determinar todas las posibles relaciones y tipos de estas, esto
+se puede hacer en lenguaje natural.
+### 2.2 Vista integrada
+Como todo proceso de software, el del diseño de una base de datos también es un trabajo en equipo, por ende
+pueden surgir diferentes perspectivas para llegar a una solución óptima, lo cual puede derivar en redundancias y/o 
+inconsistencias. Para no incurrir en estos errores lo más acertado es tener una sola vista global, que debe ser 
+con la semántica ER.
+### 2.3 Transformación del modelo conceptual a tablas en SQL
+### 2.4 Normalización de tablas
+Este paso consiste en: simplificar los campos de un registro buscando que estos sean atómicos, eliminar las relaciones
+cuyos datos no dependan enteramente de la PK del registro, y por último eliminar relaciones con dependencias transitivas.
+## 3. Diseño físico 
+Una vez terminado el diseño lógico y normalizadas las tablas se empieza a definir como será el almacenamiento y acceso a los datos para que la base de datos pueda rendir de acuerdo a lo esperado.
+## 4. Implementación, monitoreo y modificación
+Ya completado el diseño la base de datos se crea la base de datos mediante el lenguaje DDL, posteriormente se podrá consultar y actualizar la base de datos con el lenguaje DML. Cuando entre en operación la base de datos se monitorea si su rendimiento es el esperado, si el usuario final está satisfecho, en caso de que sea lo contrario se deben hacer modificaciones.
+# Elementos de un modelo conceptual: entidades, atributos, relaciones.
+# Explicar el proceso para hacer un modelo conceptual usando un ejemplo
