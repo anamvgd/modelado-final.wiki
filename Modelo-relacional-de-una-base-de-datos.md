@@ -1,0 +1,3 @@
+- Elementos del modelo relacional.
+- Representación del modelo relacional.
+- Restricciones de integridad.
