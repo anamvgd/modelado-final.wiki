@@ -1,0 +1,3 @@
+- Diseño de una base de datos: requerimientos.
+- Elementos de un modelo conceptual: entidades, atributos, relaciones.
+- Explicar el proceso para hacer un modelo conceptual usando un ejemplo
