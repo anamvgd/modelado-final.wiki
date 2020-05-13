@@ -24,4 +24,22 @@ Una vez terminado el diseño lógico y normalizadas las tablas se empieza a defi
 ## 4. Implementación, monitoreo y modificación
 Ya completado el diseño la base de datos se crea la base de datos mediante el lenguaje DDL, posteriormente se podrá consultar y actualizar la base de datos con el lenguaje DML. Cuando entre en operación la base de datos se monitorea si su rendimiento es el esperado, si el usuario final está satisfecho, en caso de que sea lo contrario se deben hacer modificaciones.
 # Elementos de un modelo conceptual: entidades, atributos, relaciones.
+## 1. Entidades
+	Estas son los principales objetos de datos de los cuales se desean almacenar información,
+	suelen representar elementos de la vida real tales como: personas, lugares, cosas, entre otros.
+	
+## 2. Atributos
+	Características únicas de las entidades que brindan una desceripción de estas. A una ocurrencia 
+	(o instancia) de un atributo en una relación o entidad se le conoce como *valor de atributo*.
+	Existen dos tipos de atributos:
+	**Identificador/llave**: detealla una característica única de una entidad. Pueden existir más de un
+	identificador en una entidad.
+	
+	**Descriptor**: detalla una característica no única de una entidad.
+	
+## 3. Relaciones
+	Representan asociaciones del mundo real entre una o más entidades, no tiene existencia física o
+	concepttual, pues depende de las asociaciones entre entidades. Las relaciones se describen en:
+	grado, conectividad y existencia.
+	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
