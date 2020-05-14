@@ -55,7 +55,7 @@ Representan asociaciones del mundo real entre una o más entidades, no tiene exi
 conceptual, pues depende de las asociaciones entre entidades. Las relaciones se describen en:
 grado, conectividad y existencia.
 ### 3.1 Roles 
-También conocidad como relación recursiva o uniaria, es una relación entre una misma entidad.
+También conocidas como relación recursiva o uniaria, es una relación entre una misma entidad.
 
 ### 3.2 Participación de una entidad en una relación
 Cuando nos referimos a la participación de una entidad en una relación, nos remitimos a dos posibilidades *opcional* y *mandatoria*
@@ -66,6 +66,6 @@ Cuando nos referimos a la participación de una entidad en una relación, nos re
 
 ### 3.3 Cardinalidad de una entidad en una relación
 La cardinalidad de una entidad en una relación determina la ocurrencia de una entidad a otra con la que está asociada.
-Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-amuchos*.
+Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-a-muchos*.
 	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
