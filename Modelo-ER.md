@@ -58,6 +58,14 @@ grado, conectividad y existencia.
 También conocidad como relación recursiva o uniaria, es una relación entre una misma entidad.
 
 ### 3.2 Participación de una entidad en una relación
+Cuando nos referimos a la participación de una entidad en una relación, nos remitimos a dos posibilidades *opcional* y *mandatoria*
 
+**Opcional**: esto sucede cuando la ocurrencia de una relación no necesita existir siempre.
+
+**Mandatoria**: cuando la ocurrencia de una relación siempre existe.
+
+### 3.3 Cardinalidad de una entidad en una relación
+La cardinalidad de una entidad en una relación determina la ocurrencia de una entidad a otra con la que está asociada.
+Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-amuchos*.
 	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
