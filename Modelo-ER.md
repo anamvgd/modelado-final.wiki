@@ -2,9 +2,8 @@
 
 ## 1. Requerimientos
 Para satisfacer los requerimientos de información de una organización, es necesario previamente
-haber entrevistado a los usuarios finales del aplicativo, esto con la finalidad de tener un formato formal con la especificación de los requerimientos, los cuales pueden consistir en: datos a procesar
+haber entrevistado a los usuarios finales del aplicativo, esto con la finalidad de tener un formato formal con la especificación de los requerimientos, los cuales pueden consistir en: datos a procesar,
 relaciones naturales y el software en el que se desea implementar.
-
 
 ## 2. Diseño lógico
 Es deseable que en este paso se muestren la totalidad de los datos y relaciones recolectadas en el paso
@@ -21,9 +20,7 @@ pueden surgir diferentes perspectivas para llegar a una solución óptima, lo cu
 inconsistencias. Para no incurrir en estos errores lo más acertado es tener una sola vista global, que debe ser 
 con la semántica ER.
 
-### 2.3 Transformación del modelo conceptual a tablas en SQL
-
-### 2.4 Normalización de tablas
+### 2.3 Normalización de tablas
 Este paso consiste en: simplificar los campos de un registro buscando que estos sean atómicos, eliminar las relaciones
 cuyos datos no dependan enteramente de la PK del registro, y por último eliminar relaciones con dependencias transitivas.
 
@@ -32,7 +29,6 @@ Una vez terminado el diseño lógico y normalizadas las tablas se empieza a defi
 
 ## 4. Implementación, monitoreo y modificación
 Ya completado el diseño la base de datos se crea la base de datos mediante el lenguaje DDL, posteriormente se podrá consultar y actualizar la base de datos con el lenguaje DML. Cuando entre en operación la base de datos se monitorea si su rendimiento es el esperado, si el usuario final está satisfecho, en caso de que sea lo contrario se deben hacer modificaciones.
-
 
 # Elementos de un modelo conceptual: entidades, atributos, relaciones.
 
@@ -69,3 +65,7 @@ La cardinalidad de una entidad en una relación determina la ocurrencia de una e
 Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-a-muchos*.
 	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
+
+*Credits Sort* una micro empresa, con 3 años de antigüedad, ubicada en el oriente de la ciudad de Cali, se dedica a vender electrodomésticos a crédito.
+
+La empresa lleva su sistema de ventas en un libro, por lo tanto ha decidido dar el salto hacia lo digital, es por eso que todos los datos alojados en este libro se desean trasladar a un base de datos con las siguiente especificaciones: registrar datos de los clientes tales como, número de identificación, nombre, apellidos, teléfono y dirección. Una vez registrado el cliente, se podrá habilitar la compra de un artículo, del artículo es necesario saber: su código, descripción, precio y unidades en stock. De la compra se desea almacenar: la fecha de la misma y las unidades compradas. 
