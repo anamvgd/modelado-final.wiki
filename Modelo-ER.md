@@ -69,6 +69,7 @@ Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibil
 Para realizar un modelo conceptual, primeramente se necesita un enunciado. 
 
 > *Credits Sort*, una micro empresa, con 3 años de antigüedad, ubicada en el oriente de la ciudad de Cali, se dedica a vender electrodomésticos a crédito.
+
 > La empresa lleva su sistema de ventas en un libro, por lo tanto ha decidido dar el salto hacia lo digital, es por eso que todos los datos alojados en este libro se desean trasladar a un base de datos con las siguiente especificaciones: registrar datos de los clientes tales como, número de identificación, nombre, apellidos, teléfono y dirección. Una vez registrado el cliente, este podrá comprar un artículo, del artículo es necesario saber: su código, descripción, precio y unidades en stock. De la compra se desea almacenar: la fecha de la misma y las unidades compradas. 
 
 Una vez que tengamos el enunciado procedemos a identificar las posibles entidades y relaciones, esto se puede lograr resaltando todos los sustantivos presentes en el enunciado, en este primer filtro tenemos entidades candidatas.
@@ -81,7 +82,7 @@ Así, las entidades en este ejemplo sería: *Cliente* y *Artículo*. *Libro* y *
 
 Para el siguiente paso, se hará una matriz con las entidades en el que cada espacio será como se relacionan estas.
 
-|  | Description | 
-| ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+|  | **Cliente**| **Artículo** |
+| ----------- | ----------- | ----------- |
+| **Cliente** |  | Compra un |
+| **Artículo** | Es comprado por | |
