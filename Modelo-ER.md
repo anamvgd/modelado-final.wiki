@@ -72,6 +72,8 @@ Para realizar un modelo conceptual, primeramente se necesita un enunciado.
 
 > La empresa lleva su sistema de ventas en un libro, por lo tanto ha decidido dar el salto hacia lo digital, es por eso que todos los datos alojados en este libro se desean trasladar a un base de datos con las siguiente especificaciones: registrar datos de los clientes tales como, número de identificación, nombre, apellidos, teléfono y dirección. Una vez registrado el cliente, este podrá comprar uno o más artículos, del artículo es necesario saber: su código, descripción, precio y unidades en stock. De la compra se desea almacenar: la fecha de la misma y las unidades compradas. [^1]
 
+[^1]: [Adaptado de](https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Actividades.html#obten-el-diagrama-relacional-a-partir-el-e-r-obtenido-en-la-cuestion-8)
+
 Una vez que tengamos el enunciado procedemos a identificar las posibles entidades y relaciones, esto se puede lograr resaltando todos los sustantivos presentes en el enunciado, en este primer filtro tenemos entidades candidatas.
 
 Para este sencillo ejemplo, las posibles identidades serían: *Cliente*, *Compra*, *Artículo* y *Libro*.
@@ -89,4 +91,4 @@ Para el siguiente paso, se hará una matriz con las entidades en el que cada esp
 
 El siguiente paso es diagramar las entidades, atributos, relaciones y cardinalidades que se obtuvieron del paso anterior.
 
-[^1]: [Adaptado de](https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Actividades.html#obten-el-diagrama-relacional-a-partir-el-e-r-obtenido-en-la-cuestion-8)
+
