@@ -1,4 +1,4 @@
-# Diseño de una base de datos: requerimientos.
+# Diseño de una base de datos
 
 ## 1. Requerimientos
 Para satisfacer los requerimientos de información de una organización, es necesario previamente
@@ -50,6 +50,7 @@ identificador en una entidad.
 Representan asociaciones del mundo real entre una o más entidades, no tiene existencia física o
 conceptual, pues depende de las asociaciones entre entidades. Las relaciones se describen en:
 grado, conectividad y existencia.
+
 ### 3.1 Roles 
 También conocidas como relación recursiva o uniaria, es una relación entre una misma entidad.
 
@@ -62,12 +63,8 @@ Cuando nos referimos a la participación de una entidad en una relación, nos re
 
 ### 3.3 Cardinalidad de una entidad en una relación
 La cardinalidad de una entidad en una relación determina la ocurrencia de una entidad a otra con la que está asociada.
-<<<<<<< HEAD
-Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-amuchos*.
 
-=======
-Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-a-muchos*.
->>>>>>> 0117c9289ff861f8058bb6cab17eeef52a2a6548
+Hay dos posibles valores: *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-amuchos*.
 	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
 
@@ -95,6 +92,8 @@ Para el siguiente paso, se hará una matriz con las entidades en el que cada esp
 | **Artículo** | Es comprado por | |
 
 Finalmente se diagraman las entidades, atributos, relaciones y cardinalidades que se obtuvieron del paso anterior.
+
 ![Diagrama](diagramaConceptual.png)
 
+Esto se fue hacer en lenguaje UML o ER, pero por comodidad y facilidad, se escogió el último.
 
