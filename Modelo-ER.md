@@ -67,5 +67,6 @@ Cuando nos referimos a la participación de una entidad en una relación, nos re
 ### 3.3 Cardinalidad de una entidad en una relación
 La cardinalidad de una entidad en una relación determina la ocurrencia de una entidad a otra con la que está asociada.
 Hay dos posibles valores *uno* y *muchos*, juntando estas obtenemos tres posibilidades: *uno-a-uno*, *uno-a-muchos* y *muchos-amuchos*.
+
 	
 # Explicar el proceso para hacer un modelo conceptual usando un ejemplo
