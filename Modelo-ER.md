@@ -95,5 +95,5 @@ Finalmente se diagraman las entidades, atributos, relaciones y cardinalidades qu
 
 ![Diagrama](diagramaConceptual.png)
 
-Esto se fue hacer en lenguaje UML o ER, pero por comodidad y facilidad, se escogió el último.
+__Este paso se puede hacer en lenguaje UML o ER, pero por comodidad y facilidad, se escogió el último.
 
