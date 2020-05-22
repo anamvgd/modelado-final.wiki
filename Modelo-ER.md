@@ -90,4 +90,8 @@ Para el siguiente paso, se hará una matriz con las entidades en el que cada esp
 
 El siguiente paso es diagramar las entidades, atributos, relaciones y cardinalidades que se obtuvieron del paso anterior.
 
+Here's a sentence with a footnote. [^1]
+
+[^1]: This is the footnote.
+
 
