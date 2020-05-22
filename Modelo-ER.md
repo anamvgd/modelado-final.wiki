@@ -94,7 +94,7 @@ Para el siguiente paso, se hará una matriz con las entidades en el que cada esp
 | **Cliente** |  | Compra un |
 | **Artículo** | Es comprado por | |
 
-El siguiente paso es diagramar las entidades, atributos, relaciones y cardinalidades que se obtuvieron del paso anterior.
-
+Finalmente se diagraman las entidades, atributos, relaciones y cardinalidades que se obtuvieron del paso anterior.
+![Diagrama](diagramaConceptual.png)
 
 
