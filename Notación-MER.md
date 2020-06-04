@@ -57,3 +57,14 @@ Para el caso de la notación Pata de Gallina sería así
 
 ![Vet PdG](VetPdG.png)
 
+## Similitudes
+
+- En ambas notaciones se puede identificar la llave primaria de los demás atributos, ya que está subrayada en ambos casos.
+- Las relaciones tienen nombres, y también atributos.
+- Los tipos de relaciones y su obligatoria son visibles.
+
+## Diferencias
+
+- En la notación Pata de Gallina no hay sintaxis que nos permita identificar una identidad débil, esto sólo se puede saber ya que como vemos en el ejemplo, esa identidad no tiene identificador.
+
+
