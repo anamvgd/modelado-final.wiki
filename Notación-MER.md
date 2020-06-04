@@ -32,7 +32,7 @@ Si la relación no es utilizada para identificar otras entidades, se le llama **
 # Elementos sintácticos de la notación pata de Gallina
 
 Entidad 
-![Entidad](entidad.PNG)
+![Entidad](entidad.png)
 
 Relaciones
 ![Relaciones](relaciones.PNG)
