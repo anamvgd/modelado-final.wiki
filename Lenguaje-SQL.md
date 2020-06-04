@@ -74,3 +74,51 @@ El anterior ejemplo en la notación Chen sería:
 
 ![EjemploSQLChen](ModeloE-R_balanta.png)
 
+Transformando esto a SQL sería:
+
+```
+DROP TABLE aplica CASCADE CONSTRAINTS;
+DROP TABLE dosis CASCADE CONSTRAINTS;
+DROP TABLE paciente CASCADE CONSTRAINTS;
+DROP TABLE vacuna CASCADE CONSTRAINTS;
+CREATE TABLE aplica (
+    dosis_id_dosis           VARCHAR2(10 CHAR) NOT NULL,
+    paciente_identificacion  VARCHAR2(10) NOT NULL
+);
+ALTER TABLE aplica ADD CONSTRAINT aplica_pk PRIMARY KEY ( dosis_id_dosis,
+                                                          paciente_identificacion );
+CREATE TABLE dosis (
+    id_dosis            VARCHAR2(10 CHAR) NOT NULL,
+    lote                VARCHAR2(30 CHAR) NOT NULL,
+    fecha_abierto_lote  DATE NOT NULL,
+    fecha_vencimiento   DATE NOT NULL,
+    id_vacuna           VARCHAR2(10 CHAR) NOT NULL
+);
+ALTER TABLE dosis ADD CONSTRAINT dosis_pk PRIMARY KEY ( id_dosis );
+CREATE TABLE paciente (
+    identificacion     VARCHAR2(10) NOT NULL,
+    telefono           VARCHAR2(10 CHAR) NOT NULL,
+    edad               INTEGER,
+    feccha_nacimiento  DATE,
+    direccion          VARCHAR2(30 CHAR) NOT NULL,
+    ciudad_residencia  VARCHAR2(20 CHAR) NOT NULL
+);
+ALTER TABLE paciente ADD CONSTRAINT paciente_pk PRIMARY KEY ( identificacion );
+
+CREATE TABLE vacuna (
+    id_vacuna    VARCHAR2(10 CHAR) NOT NULL,
+    e_previene   VARCHAR2(20 CHAR) NOT NULL,
+    laboratorio  VARCHAR2(20 CHAR) NOT NULL,
+    cant_dosis   VARCHAR2(10 CHAR) NOT NULL
+);
+ALTER TABLE vacuna ADD CONSTRAINT vacuna_pk PRIMARY KEY ( id_vacuna );
+ALTER TABLE aplica
+    ADD CONSTRAINT aplica_dosis_fk FOREIGN KEY ( dosis_id_dosis )
+        REFERENCES dosis ( id_dosis );
+ALTER TABLE aplica
+    ADD CONSTRAINT aplica_paciente_fk FOREIGN KEY ( paciente_identificacion )
+        REFERENCES paciente ( identificacion );
+ALTER TABLE dosis
+    ADD CONSTRAINT pertenece FOREIGN KEY ( id_vacuna )
+        REFERENCES vacuna ( id_vacuna );
+```
