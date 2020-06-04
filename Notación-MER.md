@@ -38,4 +38,12 @@ Entidad
 Relaciones
 ![Relaciones](relaciones.PNG)
 
-# Chen vs Pata de Gallina.
+# Chen vs Pata de Gallina
+
+La tienda veterinaria _littlest pet shop_ lo contactó para hacer un pequeño sistema de información para manejar la información de los clientes  de sus mascotas, las citas, los veterinarios y las pólizas de atención.
+Los clientes de la veterinaria son personas, amantes de los animales que tienen una o más mascotas. En la aplicación se deben registrar los datos de los clientes tales como número de identificación, nombre, apellido, teléfono de contacto y dirección. Los clientes adoptan las mascotas y de cada mascota adoptada por un cliente se guardan el nombre de la mascota Y especie (sí es perro, gato. tortuga. etc).
+
+La tienda veterinaria _littlest pet shop_ se diferencia do las demás por su sistema de pólizas. Las pólizas representan un seguro para cubrir los gastos del servicio veterinario. Existen tres tipos de pólizas (estándar, silver y gold). Cada póliza tiene un identificador único y un precio. Los clientes compran las pólizas para solicitar citas para sus mascotas.  Todos  los clientes tienen al menos una póliza.
+
+El sistema de información  también registra la información de las citas y los veterinarios. Cada cita es única y de ella se registran su identificador, fecha, hora y dirección. De cada veterinario se registra su cédula, nombre, apellidos y teléfono. Al solicitar una cita. el cliente debe informar el nombre de la mascota que va a ser atendida. Cuando una cita es solicitada, la secretaria le informa al cliente los datos de la cita y además los datos del veterinario encargado de atender a su mascota.
+
