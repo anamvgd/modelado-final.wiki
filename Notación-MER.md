@@ -29,9 +29,12 @@ Si la relación no es utilizada para identificar otras entidades, se le llama **
 
 ### Representación con diagrama 
 
+# Elementos sintácticos de la notación pata de Gallina
 
-- Elementos sintácticos de la notación de Chen.
-- Elementos sintácticos de la notación pata de Gallina.
-- Estándares de nombrado: Chen.
-- Estándares de nombrado: pata de Gallina.
-- Chen vs Pata de Gallina.
+Entidad 
+![Entidad](entidad.PNG)
+
+Relaciones
+![Relaciones](relaciones.PNG)
+
+# Chen vs Pata de Gallina.
