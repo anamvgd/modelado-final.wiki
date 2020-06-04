@@ -39,7 +39,7 @@ El esquema conceptual es el conjunto de todos los esquemas para la base de datos
 
 Branch
 
-![Branch](branch.png)
+![Branch](atributos.png)
 
 Staff
 
