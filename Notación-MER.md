@@ -51,5 +51,6 @@ El sistema de información  también registra la información de las citas y los
 
 En Notación Chen el diagrama quedaría de la siguiente manera
 
+![Veterinaria Chen](vetChen.png)
 
 
