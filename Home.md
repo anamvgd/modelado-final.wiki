@@ -6,4 +6,5 @@ De esta manera, se plantea conseguir conocer lo mejor posible 5 grandes puntos:
 - Modelo relacional de una base de datos
 - Lenguaje SQL
 - Buenas prácticas para diseño de bases de datos
+
 Los cuales están presentados en una página correspondiente para cada uno, las cuales se pueden encontrar en la sección derecha de este HOME.
