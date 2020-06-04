@@ -39,19 +39,19 @@ El esquema conceptual es el conjunto de todos los esquemas para la base de datos
 
 Branch
 
-![Branch](atributos.png)
+![Branch](branch.PNG)
 
 Staff
 
-![Staff](staff.png)
+![Staff](staff.PNG)
 
 PropertyForRent
 
-![PropertyForRent](pfr.png)
+![PropertyForRent](pfr.PNG)
 
 PrivateOwner
 
-![PrivateOwner](privateowner.png)
+![PrivateOwner](privateowner.PNG)
 
 # Restricciones de integridad.
 
