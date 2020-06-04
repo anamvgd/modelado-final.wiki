@@ -72,5 +72,5 @@ Cuando un pacientes va al centro de vacunación se le aplica una o más dosis de
 
 El anterior ejemplo en la notación Chen sería:
 
-![EjemploSQLChen]()
+![EjemploSQLChen](ModeloE-R_balanta.png)
 
