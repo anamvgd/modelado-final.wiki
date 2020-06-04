@@ -55,6 +55,8 @@ En Notación Chen el diagrama quedaría de la siguiente manera
 
 Para el caso de la notación Pata de Gallina sería así
 
+![Vete PdG](vPdG.png)
+
 
 ## Similitudes
 
