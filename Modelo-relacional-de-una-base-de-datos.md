@@ -23,6 +23,15 @@ Es una colección de relaciones normalizadas con diferentes nombres.
 
 # Representación del modelo relacional.
 
+Una base de datos relacional consiste en **N** relaciones normalizadas.
+
+El estándar para representar una base de datos relacional es: nombre a la relación, seguido de los los nombres de los atributos, estos en paréntesis. La llave primaria se subraya.
+
+Branch(<ins>branchNo</ins>, street, city, postcode)
+Staff(<ins>staffNo</ins>, fName, lName, position, sex, DOB, salary, branchNo)
+PropertyForRent(<ins>propertyNo</ins>, street, city, postcode, type, rooms, rent, ownerNo, staffNo, branchNo)
+PrivateOwner(<ins>ownerNo</ins>, fName, lName, address, telNo) 
+
 # Restricciones de integridad.
 
 ## Null
