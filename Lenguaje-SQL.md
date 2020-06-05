@@ -31,6 +31,67 @@ En SQL los identificadores sirven para, valga la redundancia, identificar tablas
 | intervalo| INTERVAL | 
 | fecha | DATE, TIME, TIMESTAMP | 
 
+## Comandos DDL
+
+### CREATE
+
+Se utiliza para crear tablas, índices, entre otros, en la base de datos.
+
+```
+CREATE TABLE Guest
+(
+   guestNo INTEGER CHECK(guestNo>=1 AND guestNo<=5000),
+   guestName VARCHAR (25),
+   guestAddress VARCHAR(45),
+   PRIMARY KEY(guestNo)
+);
+```
+### ALTER 
+
+Se utiliza para modificar una tabla y/o un campo de esta.
+
+`ALTER TABLE Guest ADD CONSTRAINT guest_pk PRIMARY KEY (guestNo);`
+
+### DROP 
+
+Se utiliza para eliminar objetos de la base de datos.
+
+`DROP TABLE Guest`
+
+## Comando DML
+
+### SELECT
+
+Se utiliza para consultar registros en la base de datos, dados ciertos criterios.
+
+`SELECT guestName FROM Guest`
+
+### INSERT
+
+Utilizado para insertar datos en la base de datos.
+
+Esta operación se puede hacer de dos maneras.
+
+Agregando todos los valores.
+
+`INSERT INTO Guest VALUES (1351, 'Giovanni Boccaccio', 'Trv. 29 No. 44 - 03');`
+
+O agregando unos valores.
+
+`INSERT INTO Guest (guestNo, guestName) VALUES (1351, 'Giovanni Boccaccio');`
+
+### UPDATE
+
+Se utiliza para modificar el valor de un campo en específico.
+
+`UPDATE Guest SET guestName='Pedro Páramo' WHERE guestName='Giovanni Boccaccio'`
+
+### DELETE
+
+Se utiliza para eliminar los registros de la tabla en labase de datos
+
+`DELETE FROM Guest WHERE guestNo = 1351`
+
 ## Restricciones
 
 ### NOT NULL
@@ -41,25 +102,29 @@ Algunas columnas deben contener un valor válido, por lo tanto no debería haber
 
 Por el contrario NULL permite que haya valores nulos en esa columna.
 
-## CHECK
+### CHECK
 
 Permite verificar el valor de de una columna, dada una condición.
 
 `sex CHAR NOT NULL CHECK(sex IN ('M', 'F'))`
 
-## PRIMARY KEY
+### PRIMARY KEY
 
 Apunta a la llave primaria de una tabla
 
 `PRIMARY KEY (propertyNo)`
 
-## FOREIGN KEY 
+### FOREIGN KEY 
 
 Señala la llave foránea que referencia a otra tabla
 
 `FOREIGN KEY(branchNO) REFERENCES Branch`
 
-## CASCADE
+### UNIQUE
+
+Indica que ese campo debe tener un valor único e irrepetible
+
+`staffNo INTEGER UNIQUE`
 
 # Ejemplo
 
